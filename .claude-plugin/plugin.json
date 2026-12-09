@@ -12,7 +12,7 @@
   "repository": "https://github.com/Saisify/saisify-claude-plugin",
   "license": "MIT",
   "keywords": ["marketing", "ads", "ad research", "social media", "landing pages", "sales funnels", "email automation"],
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://github.com/Saisify/saisify-claude-plugin#readme",
   "supportUrl": "https://saisify.com/support/",
   "privacyPolicyUrl": "https://saisify.com/privacy/",
