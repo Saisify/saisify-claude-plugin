@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "saisify": {
+      "type": "http",
+      "url": "https://app.saisify.com/claude-mcp"
+    }
+  }
+}

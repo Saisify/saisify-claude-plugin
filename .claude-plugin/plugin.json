@@ -1,0 +1,20 @@
+{
+  "name": "saisify",
+  "displayName": "Saisify",
+  "version": "1.0.0",
+  "description": "Research winning ads and social posts, write ad copy from what is already working, build and publish websites and sales funnels, and run email automations in your Saisify account.",
+  "author": {
+    "name": "Saisify",
+    "email": "support@saisify.com",
+    "url": "https://saisify.com"
+  },
+  "homepage": "https://saisify.com/mcp/",
+  "repository": "https://github.com/Saisify/saisify-claude-plugin",
+  "license": "MIT",
+  "keywords": ["marketing", "ads", "ad research", "social media", "landing pages", "sales funnels", "email automation"],
+  "icon": "./icon.png",
+  "documentationUrl": "https://github.com/Saisify/saisify-claude-plugin#readme",
+  "supportUrl": "https://saisify.com/support/",
+  "privacyPolicyUrl": "https://saisify.com/privacy/",
+  "termsOfServiceUrl": "https://saisify.com/terms/"
+}
