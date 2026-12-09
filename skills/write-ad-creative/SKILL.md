@@ -5,7 +5,7 @@ description: Write ad copy and creative briefs grounded in Saisify research. Use
 
 # Write ad creative
 
-This skill produces written ad creative: hooks, primary text, headlines, calls to action, short video scripts and briefs for the visuals. The Saisify connector in this plugin does not create images or video, so never offer to generate them. Describe the visual in a brief the user can shoot or hand to a designer.
+This skill produces written ad creative: hooks, primary text, headlines, calls to action, short video scripts and briefs for the visuals. It does not create images or video, and never asks Saisify to generate them. Describe the visual in a brief the user can shoot or hand to a designer.
 
 ## 1. Get the offer straight
 

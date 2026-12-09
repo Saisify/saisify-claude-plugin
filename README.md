@@ -33,7 +33,7 @@ Try:
 
 ### Write ad creative
 
-Claude turns that research into ad copy: hooks, primary text, headlines and calls to action, plus a written brief for the image or video you will shoot. This plugin does not create images or video.
+Claude turns that research into ad copy: hooks, primary text, headlines and calls to action, plus a written brief for the image or video you will shoot. This skill writes; it does not create images or video.
 
 Try:
 
