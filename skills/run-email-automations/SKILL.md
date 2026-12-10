@@ -5,7 +5,7 @@ description: Create, edit, publish, turn on or off and review email automations 
 
 # Run email automations
 
-Automations belong to an app. Every edit uses revision tokens from `get_automation`, so read before you write. Nothing sends to customers until the user has chosen how sending works.
+Automations belong to an app. Every edit uses the revision values from `get_automation`, so read before you write. Nothing sends to customers until the user has chosen how sending works.
 
 ## 1. Pick the app
 
@@ -26,7 +26,7 @@ For a custom automation:
 
 Example welcome sequence graph:
 
-```json
+```
 {"version":1,"trigger":{"type":"contact_created"},"steps":[
   {"id":"welcome","type":"send_email","template":{"subject":"Welcome to [business name]","body_text":"Thanks for joining us. Here is what happens next."}},
   {"id":"pause","type":"wait_duration","amount":2,"unit":"days"},
@@ -76,4 +76,4 @@ Call `get_automation_results` with `app_id`, `workflow_id` and `frame` (`30`, `9
 ## Rules
 
 - Never turn an automation on, switch it to `handle`, or approve an email without the user's explicit OK in this conversation.
-- If a revision token is stale, call `get_automation` again and retry once.
+- If a revision value is stale, call `get_automation` again and retry once.
