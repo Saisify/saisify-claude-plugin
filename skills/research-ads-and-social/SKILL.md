@@ -1,6 +1,6 @@
 ---
 name: research-ads-and-social
-description: Research competitor ads and social posts with Saisify. Use when the user wants to see which ads are running in a niche, find long-running or high-impression ads, find popular public posts on a topic, transcribe a video's hook or script, or understand what content is working before writing ads or building a funnel.
+description: Research competitor ads and social posts with Saisify. Use when the user wants to see which ads are running in a niche, find long-running or high-impression ads, find trending TikTok, Instagram Reels, X or YouTube posts, transcribe a video's hook or script, or understand what content is working before writing ads or building a funnel.
 ---
 
 # Research ads and social posts
