@@ -1,6 +1,6 @@
 # Saisify for Claude
 
-Saisify is an AI marketing workspace. This plugin connects Claude to your Saisify account so you can research what is already selling, write ads from it, build and publish the website or sales funnel behind them, and run the email automations that follow up with every lead.
+Saisify is an AI marketing workspace. This plugin connects Claude to your Saisify account so you can build and publish websites and sales funnels, run the email automations that follow up with every lead, and write the ads that send people there.
 
 It adds two things to Claude:
 
@@ -22,23 +22,6 @@ In Claude Code, run `/mcp`, choose `saisify`, and sign in.
 
 ## What you can do
 
-### Research ads and social posts
-
-Search the ad library for active ads by phrase and country. Search TikTok, Instagram Reels, X and YouTube by keyword, hashtag or trending. Get a transcript of any public video post so you can read its hook and script. Transcripts are saved to your Saisify Files.
-
-Try:
-
-- "Find the longest-running active ads for meal-prep coaching in the US and tell me what their hooks have in common."
-- "What is trending on TikTok for #sidehustle this week? Transcribe the top three videos."
-
-### Write ad creative
-
-Claude turns that research into ad copy: hooks, primary text, headlines and calls to action, plus a written brief for the image or video you will shoot. This skill writes; it does not create images or video.
-
-Try:
-
-- "Write five Facebook ad variations for my bookkeeping course, based on what is working for competitors."
-
 ### Build and publish websites and funnels
 
 Ask Saisify to build a website, sales funnel, online course, membership site or business app, follow the build, answer its questions, and open a preview. Claude asks you to approve the exact version before anything goes public, and before connecting a custom domain.
@@ -57,6 +40,35 @@ Try:
 
 - "Set up a welcome sequence for new leads in my coaching app."
 - "Show me last month's results for my abandoned-checkout automation."
+
+### Write ad creative
+
+Claude writes ad copy for your offer: hooks, primary text, headlines and calls to action, plus a written brief for the image or video you will shoot. This skill writes; it does not create images or video.
+
+Try:
+
+- "Write five Facebook ad variations for my bookkeeping course, based on what is working for competitors."
+
+### Research what is working
+
+Look up active ads in the ad library by phrase and country, see public posts on a topic, and get a transcript of a public video so you can read its hook and script. Transcripts are saved to your Saisify Files. Use it to ground your ads and pages in what already works.
+
+Try:
+
+- "Find the longest-running active ads for meal-prep coaching in the US and tell me what their hooks have in common."
+- "Find recent popular videos about side hustles and summarize their hooks."
+
+## What the connector can change
+
+Most of the connector's tools only read your Saisify account. These tools act on it. Their descriptions tell Claude to get your OK before it publishes a website, approves anything or connects a domain:
+
+- **Send.** Approving an email in Saisify queues it for sending: an AI employee's reply, an automation's email to a customer, or a resent receipt or access email. Setting an automation to send on its own, and turning it on, lets it email your contacts without asking each time.
+- **Publish.** Publishing a website makes it public, and taking it offline removes it from the web. Publishing an automation saves a new live version.
+- **Replace and stop.** Editing an automation replaces its saved draft or settings. Stopping a chat cancels the running work and clears its queued messages.
+- **Spend.** Approving an ad campaign launch in Saisify can start ad spend in the ad account you connected to Saisify. Chats with Saisify and research searches use credits from your Saisify plan.
+- **Change access.** Publishing changes who can see a website. Connecting a domain points that domain at your app, and choosing a sending domain changes the address an app's email comes from.
+
+No tool deletes your apps, files, chats or contacts, makes a card payment, or changes who can sign in to your Saisify account.
 
 ## Data
 

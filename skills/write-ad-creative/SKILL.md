@@ -1,6 +1,6 @@
 ---
 name: write-ad-creative
-description: Write ad copy and creative briefs grounded in Saisify research. Use when the user asks for Facebook, Instagram, TikTok or YouTube ad copy, hooks, headlines, primary text, ad angles, video scripts or a brief for an ad image or video, especially for their own offer or after researching competitors.
+description: Write ad copy and creative briefs grounded in Saisify research. Use when the user asks for social or video ad copy, hooks, headlines, primary text, ad angles, video scripts or a brief for an ad image or video, especially for their own offer or after researching competitors.
 ---
 
 # Write ad creative
