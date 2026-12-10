@@ -1,8 +1,8 @@
 {
   "name": "saisify",
   "displayName": "Saisify",
-  "version": "1.0.1",
-  "description": "AI marketing for Claude: research the ads and TikTok, Instagram, X and YouTube posts already working in your niche, write ad copy from them, build and publish websites and sales funnels, and run email follow-ups in your Saisify account.",
+  "version": "1.0.2",
+  "description": "Build and publish websites and sales funnels, run email automations, and write ad copy in your Saisify account, with Claude asking you before anything goes live.",
   "author": {
     "name": "Saisify",
     "url": "https://saisify.com"
@@ -10,7 +10,7 @@
   "homepage": "https://saisify.com/mcp/",
   "repository": "https://github.com/Saisify/saisify-claude-plugin",
   "license": "MIT",
-  "keywords": ["marketing", "ads", "ad-research", "ad-copy", "social-media", "tiktok", "instagram", "youtube", "sales-funnels", "landing-pages", "email-automation"],
+  "keywords": ["marketing", "websites", "sales-funnels", "landing-pages", "email-automation", "ad-copy"],
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://saisify.com/claude-mcp/",
   "supportUrl": "https://saisify.com/support/",
