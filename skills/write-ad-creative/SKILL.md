@@ -14,7 +14,7 @@ You need four facts. Ask only for the missing ones, in one message.
 - **What it is:** "a 6-week online boxing course", not "a course".
 - **Who it is for:** the buyer in their own words.
 - **The main result:** what the buyer gets, with a number if the user has one.
-- **The next step:** buy, book a call, join a waitlist, download a free guide.
+- **The next step:** buy, book a call, join a waitlist, get a free guide.
 
 Example question: "Who is this for, and what should someone do after clicking: buy, book a call, or grab a free guide?"
 
@@ -37,7 +37,7 @@ For each variation give exactly:
 - **Hook** (first line, under 12 words)
 - **Primary text** (40 to 90 words, short lines, one idea per line)
 - **Headline** (under 8 words)
-- **Call to action** (one of: Learn more, Sign up, Shop now, Book now, Get offer, Download)
+- **Call to action** (one of: Learn more, Sign up, Shop now, Book now, Get offer)
 - **Visual brief** (two sentences: what is on screen, and the first thing the viewer sees)
 
 Angles to rotate through:

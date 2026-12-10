@@ -79,4 +79,4 @@ Saisify's privacy policy is at https://saisify.com/privacy/. It covers what data
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT license.

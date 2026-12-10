@@ -54,7 +54,7 @@ To take a site offline, use `action: "unpublish"`, show the `version_number` and
 ## 6. Custom domain
 
 1. Call `get_app_domains` to see what is set up.
-2. Confirm the exact address with the user. For a root domain, say: "This connects both example.com and www.example.com. OK?"
+2. Confirm the exact address with the user. For a root domain, say that it connects both the root domain and its www address, and ask for an OK.
 3. Call `connect_app_domain` with `app_id` and `hostname`.
 4. Show the DNS records from the result as a table (type, name, value) and tell the user to add them at their domain registrar.
 5. Later, call `check_app_domain` with the `domain_id` to see if it verified.

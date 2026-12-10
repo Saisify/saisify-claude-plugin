@@ -48,7 +48,7 @@ X supports keyword search only. For Instagram Reels keyword search, page with `p
 
 For the two or three strongest videos, call `analyze_video`:
 
-1. Start: pass `url` and a new UUID as `request_id`.
+1. Start: pass the video link and a new UUID as `request_id`.
 2. Check: pass the returned `receipt_id` alone until it is finished.
 3. Read: pass `receipt_id` with `read_text: true`. Follow `next_text_cursor` as `text_cursor` until it is null.
 
